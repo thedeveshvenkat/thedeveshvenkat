@@ -1,5 +1,5 @@
 
-# Hi, I'm Devesh 👋
+# Hi, I'm Devesh
 
 Computer Science student at **Georgia Tech** interested in Software Engineering, Data Science, and Machine Learning.
 
